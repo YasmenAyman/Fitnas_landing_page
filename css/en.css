@@ -1,0 +1,30 @@
+.navigation .navbar-default .nav-left{float: right;}
+.hero .dots,.about .dots{right: 10px;left: auto;}
+.company_logo ul li{margin-right: 20px;margin-left: 0;}
+.features .feature_block i{margin-right: 20px;margin-left: 0;}
+.about{background-image: url(../images/about_bg_en.png);}
+.reviews .pic .reviews_img{transform: rotateY(180deg);}
+.reviews .row{padding-right: 0;padding-left: 10%;}
+.img_note h6, .img_rate h6{margin-left: 10px;margin-right: 0;}
+.img_note img{margin-left: 10px;margin-right: 0;}
+.review_block{direction: ltr;}
+.reviews .review_block .info img{margin-left: 0;margin-right: 15px;}
+.reviews .review_block .rate h3{margin-left: 5px;margin-right: 0;}
+.review_block{margin-right: auto;}
+.footer_top form .form-control{padding-right: 140px;padding-left: 15px;}
+.footer_top form .btn{left: auto;right: 0;border-radius: 0 20px 20px 0;}
+.packages .package_block .row{direction: ltr;}
+
+@media (max-width: 991px){
+	.clicker{margin-left: 20px;margin-right: 0;float: right;}
+	.contact_mobile{float: right;}
+	.overlay{left: 0;right: auto;}
+	.navigation .navbar-default .navbar-nav{float: left;text-align: left;}
+	.overlay .closebtn{right: 10px;left: auto;}
+	.navigation .navbar-default .navbar-nav li:after{display: none;}
+	.download h1{font-size: 26px;}
+}
+
+@media (max-width: 768px){
+
+}
